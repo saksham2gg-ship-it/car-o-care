@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Car-O-Care - automotive solutions in New Gurugram. Car service, repair, AC, denting, painting and detailing.">
+  <title>Services | Car-O-Care</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <img src="brand-logo.jpg" alt="">
+        <span class="brand-name">Car-O-Care</span>
+      </a>
+      <button id="menuBtn" class="menu-btn" aria-label="Open menu">&#9776;</button>
+      <nav id="nav" class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn-small" href="contact.html">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Our Services</h1>
+    </div>
+  </section>
+
+
+  <section class="section">
+    <div class="container">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="maintenance">Maintenance</button>
+        <button class="filter-btn" data-filter="repair">Repair</button>
+        <button class="filter-btn" data-filter="cosmetic">Cosmetic</button>
+      </div>
+      <div class="grid-3">
+
+        <div class="card service-card" data-category="maintenance">
+          <div class="photo-wrap"><img class="photo" src="oil-changeimage.jpg" alt="Engine oil being poured into a car"><span class="badge"><img src="oil-change-icon.jpg" alt="Oil can icon"></span></div>
+          <div class="card-body">
+            <h3>Periodic Service &amp; Oil Change</h3>
+            <p>Engine oil, oil filter, air filter and a complete check-up as per your car's schedule.</p>
+            <a class="btn btn-small" href="contact.html">Enquire</a>
+          </div>
+        </div>
+
+        <div class="card service-card" data-category="repair">
+          <div class="photo-wrap"><img class="photo" src="enigne-diagnostics.jpg" alt="Mechanic using a diagnostic tablet on an engine"><span class="badge"><img src="engine-icon.jpg" alt="Engine icon"></span></div>
+          <div class="card-body">
+            <h3>Engine Repair &amp; Diagnostics</h3>
+            <p>Scanner-based fault finding and engine repair for overheating, noise and warning lights.</p>
+            <a class="btn btn-small" href="contact.html">Enquire</a>
+          </div>
+        </div>
+
+        <div class="card service-card" data-category="repair">
+          <div class="photo-wrap"><img class="photo" src="brakes-suspension.jpg" alt="Mechanic fitting a new brake pad on a disc brake"><span class="badge"><img src="disc-brake-icon_.jpg" alt="Brake disc icon"></span></div>
+          <div class="card-body">
+            <h3>Brakes &amp; Suspension</h3>
+            <p>Brake pads, discs, shock absorbers and suspension parts checked and replaced.</p>
+            <a class="btn btn-small" href="contact.html">Enquire</a>
+          </div>
+        </div>
+
+        <div class="card service-card" data-category="maintenance">
+          <div class="photo-wrap"><img class="photo" src="ac-serviceimage.jpg" alt="Replacing a car AC cabin filter"><span class="badge"><img src="ac-vent-icon.jpg" alt="Car AC icon"></span></div>
+          <div class="card-body">
+            <h3>AC Service &amp; Repair</h3>
+            <p>AC gas refill, cabin filter change, leak check and cooling repair.</p>
+            <a class="btn btn-small" href="contact.html">Enquire</a>
+          </div>
+        </div>
+
+        <div class="card service-card" data-category="repair">
+          <div class="photo-wrap"><img class="photo" src="battery-repair.jpg" alt="Testing a car battery with a multimeter"></div>
+          <div class="card-body">
+            <h3>Battery &amp; Electrical</h3>
+            <p>Battery testing and replacement, wiring and electrical fault repair.</p>
+            <a class="btn btn-small" href="contact.html">Enquire</a>
+          </div>
+        </div>
+
+        <div class="card service-card" data-category="maintenance">
+          <div class="photo-wrap"><img class="photo" src="wheel-alignmentimage.jpg" alt="Wheel alignment machine fitted on a car wheel"><span class="badge"><img src="wheel-alignment-icon.jpg" alt="Wheel and spanner icon"></span></div>
+          <div class="card-body">
+            <h3>Tyres &amp; Wheel Alignment</h3>
+            <p>Computerised wheel alignment, balancing and tyre fitting.</p>
+            <a class="btn btn-small" href="contact.html">Enquire</a>
+          </div>
+        </div>
+
+        <div class="card service-card" data-category="cosmetic">
+          <div class="photo-wrap"><img class="photo" src="car-wash-detailing.jpg" alt="Foam hand wash and interior vacuum cleaning"><span class="badge"><img src="car-wash-icon.jpg" alt="Car wash icon"></span></div>
+          <div class="card-body">
+            <h3>Car Wash &amp; Detailing</h3>
+            <p>Hydraulic foam wash, polishing and interior and exterior detailing.</p>
+            <a class="btn btn-small" href="contact.html">Enquire</a>
+          </div>
+        </div>
+
+        <div class="card service-card" data-category="cosmetic">
+          <div class="photo-wrap"><img class="photo pos-left" src="denting-painting.jpg" alt="Technician working on wheels in the paint booth"></div>
+          <div class="card-body">
+            <h3>Denting &amp; Painting</h3>
+            <p>Dent removal, scratch repair and full-body paint in our paint booth.</p>
+            <a class="btn btn-small" href="contact.html">Enquire</a>
+          </div>
+        </div>
+
+        <div class="card service-card" data-category="repair">
+          <div class="photo-wrap"><img class="photo" src="mechanic-working-on-engine.jpg" alt="Mechanics working on a car gearbox and clutch"></div>
+          <div class="card-body">
+            <h3>Transmission &amp; Clutch</h3>
+            <p>Gearbox and clutch repair and replacement for manual and automatic cars.</p>
+            <a class="btn btn-small" href="contact.html">Enquire</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section grey">
+    <div class="container two-col">
+      <img src="computer-diagnostics.jpg" alt="Technician using a diagnostic tablet inside a car">
+      <div>
+        <span class="accent">Smart checks</span>
+        <h2>We Find the Real Problem</h2>
+        <p>Modern cars need modern tools. We scan your car with computer diagnostics first, explain what we find in simple words and only then start the repair.</p>
+        <br>
+        <a class="btn dark" href="contact.html">Book a Diagnosis</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container two-col">
+      <div>
+        <span class="accent">Body &amp; paint</span>
+        <h2>Dents Gone, Shine Back</h2>
+        <p>Our paint booth and bodywork team repair dents and scratches and match the paint so the panel looks like new. See the difference on the right.</p>
+        <br>
+        <a class="btn dark" href="gallery.html">See More Work</a>
+      </div>
+      <img src="before-after.jpg" alt="Car body before repair (top) and after paint (bottom)">
+    </div>
+  </section>
+
+  <section class="cta-band alt">
+    <div class="container">
+      <h2>Not sure what your car needs?</h2>
+      <a class="btn" href="contact.html">Talk to Us</a>
+    </div>
+  </section>
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Car-O-Care</h3>
+        <p>Automotive Solutions. Complete car service, repair, painting and care for your car, all under one roof.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Visit Us</h3>
+        <p>Rao Jaimal Market, Opp. Antriksh Heights, Near DPS School, Sector 85, New Gurugram, Haryana 122004</p>
+        <p>Phone: <a href="tel:+917428717700">+91 74287 17700</a></p>
+        <p>Email: <a href="mailto:carocare.in@gmail.com">carocare.in@gmail.com</a></p>
+        <p><a href="https://www.instagram.com/cocautomotivesolutions/" target="_blank" rel="noopener">Instagram</a> | <a href="https://www.facebook.com/CarOCareIndia/" target="_blank" rel="noopener">Facebook</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; <span id="year">2026</span> Car-O-Care. All rights reserved. Website built as a student project.</div>
+  </footer>
+
+  <!-- Floating call and WhatsApp buttons -->
+  <div class="float-buttons">
+    <a class="float-wa" href="https://wa.me/917428717700" target="_blank" rel="noopener" aria-label="WhatsApp Car-O-Care">WA</a>
+    <a class="float-call" href="tel:+917428717700" aria-label="Call Car-O-Care">Call</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
